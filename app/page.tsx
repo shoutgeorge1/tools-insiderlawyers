@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Tool Hub | Insider Lawyers",
+  title: "Tools | Insider Lawyers",
   description:
     "Free legal tools from Insider Lawyers — starting with a personal injury case value calculator.",
 };
@@ -16,7 +16,7 @@ export default function Home() {
             tools.insiderlawyers.com
           </p>
           <h1 className="mt-3 text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl">
-            Tool Hub
+            Tools
           </h1>
           <p className="mt-4 max-w-xl text-lg text-neutral-600">
             Practical tools to understand your situation—built for clarity and
